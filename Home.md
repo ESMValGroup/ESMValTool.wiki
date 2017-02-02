@@ -2,7 +2,10 @@
 
 ## What is the ESMValTool?
 
-The Earth System Model Evaluation Tool ([ESMValTool](http://www.esmvaltool.org/)) is a community diagnostics and performance metrics tool for the evaluation of Earth System Models (ESMs) that allows for routine comparison of single or multiple models, either against predecessor versions or against observations. The priority of the effort so far has been to target specific scientific themes focusing on selected Essential Climate Variables, a range of known systematic biases common to ESMs, such as coupled tropical climate variability, monsoons, Southern Ocean processes, continental dry biases and soil hydrology-climate interactions, as well as atmospheric CO2 budgets, tropospheric and stratospheric ozone, and tropospheric aerosols. The tool is being developed in such a way that additional analyses can easily be added. A set of standard namelists for each scientific topic reproduces specific sets of diagnostics or performance metrics that have demonstrated their importance in ESM evaluation in the peer-reviewed literature. The ESMValTool is a community effort open to both users and developers encouraging open exchange of diagnostic source code and evaluation results from the CMIP ensemble. This will facilitate and improve ESM evaluation beyond the state-of-the-art and aims at supporting such activities within the Coupled Model Intercomparison Project (CMIP) and at individual modeling centers. Ultimately, we envisage running the ESMValTool alongside the Earth System Grid Federation (ESGF) as part of a more routine evaluation of CMIP model simulations while utilizing observations available in standard formats (obs4MIPs) or provided by the user. 
+The Earth System Model Evaluation Tool ([ESMValTool](http://www.esmvaltool.org/), Eyring et al., 2016a) is a community diagnostics and performance metrics tool for the evaluation of Earth System Models (ESMs) that allows for routine comparison of single or multiple models, either against predecessor versions or against observations. The priority of the effort has initially been to target specific scientific themes focusing on selected Essential Climate Variables, a range of known systematic biases common to ESMs, such as coupled tropical climate variability, monsoons, Southern Ocean processes, continental dry biases and soil hydrology-climate interactions, as well as atmospheric CO2 budgets, tropospheric and stratospheric ozone, and tropospheric aerosols. The collection of standard namelists for example allows to reproduce the figures from the climate model evaluation chapter of IPCC AR5 (Chapter 9, Flato et al. (2013)) and parts of the projection chapter (Chapter 12, Collins et al., 2013). It also includes other well-established model evaluation packages such as the NCAR Climate Variability Diagnostics Package (CVDP, Phillips et al. (2014)). The tool is being developed in such a way that additional analyses can easily be added and is rapidly expanding. A set of standard namelists for each scientific topic reproduces specific sets of diagnostics or performance metrics that have demonstrated their importance in ESM evaluation in the peer-reviewed literature. The ESMValTool is a community effort open to both users and developers encouraging open exchange of diagnostic source code and evaluation results from the CMIP ensemble. This will facilitate and improve ESM evaluation beyond the state-of-the-art and aims at supporting such activities within the Coupled Model Intercomparison Project (CMIP) and at individual modeling centers. Ultimately, we envisage running the ESMValTool alongside the Earth System Grid Federation (ESGF) as part of a more routine evaluation of CMIP model simulations while utilizing observations available in standard formats (obs4MIPs) or provided by the user. 
+
+## Join the ESMValTool Development Team
+We encourage experts to provide additional diagnostic codes that would enhance the ESMValTool capability for CMIP. If you are interested to join the ESMValTool Development Team, please contact the core development team (see below).
 
 ## Main Features
 
@@ -14,7 +17,59 @@ The Earth System Model Evaluation Tool ([ESMValTool](http://www.esmvaltool.org/)
 * High flexibility: new diagnostics and more observational data can be easily added.
 * Multi-language support: Python, NCL, R... other open-source languages are possible.
 * CF/CMOR compliant: data from many different projects can be handled (CMIP, obs4mips, ana4mips, CCMI, CCMVal, AEROCOM, etc.). Routines are provided to CMOR-ize non-compliant data.
-* Integration in modeling workflows: for EMAC, NOAA-GFDL and NEMO, can be easily extended.
+* Integration in modeling workflows: for EMAC, NOAA-GFDL and NEMO, can be easily extended
+
+## ESMValTool contribution to CMIP6
+
+We argue that the CMIP community has reached a critical juncture at which many baseline aspects of model evaluation need to be performed much more efficiently to enable a systematic and rapid performance assessment of the large number of models participating in CMIP, and we announce our intention to implement such an evaluation system for CMIP6 (Eyring et al., 2016c). The ESMValTool will be used to produce a broad characterization of CMIP DECK and historical simulations as soon as new CMIP6 model experiments are published to the ESGF.  
+
+Initially, the results from the ESMValTool will be made available on a password restricted website with access limited to the CMIP6 modeling groups and the tool development teams to ensure quality control before the results will be made public. This strategy has been supported, encouraged, and approved by the Working Group of Coupled Modelling (WGCM). 
+
+Since the ESMValTool is freely available, modelling groups participating in CMIP can additionally make use of the package. They could choose, for example, to utilize the tool during the model development process in order to identify relative strengths and weaknesses of new model versions also in the context of the performance of other models or they could run the tools locally before publishing the model output to the ESGF. For models running at DKRZ, additionally a quicklook capability is developed that monitors the simulations while the model is running.
+
+We emphasize that this newly established routine evaluation of the ESMs cannot and is not meant to replace the cutting-edge and in-depth explorative analysis and research that makes use of CMIP output which will remain essential to close gaps in our scientific understanding. Rather we suggest to make the well-established parts of ESM evaluation that have demonstrated their value in the peer-reviewed literature more routine.
+
+## ESMValTool Development Team
+1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
+2. British Atmospheric Data Centre (BADC), UK
+3. Barcelona Computing Center (BSC), Spain
+4. Colorado State University, USA
+5. Deutsches Klimarechenzentrum (DKRZ), Germany
+6. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
+7. ETH Zurich, Switzerland
+8. Finnish Meteorological Institute (FMI), Finland
+9. GERICS Climate Service Center, Hamburg, Germany
+10. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
+11. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
+12. IPSL, France
+13. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
+14. Ludwig Maximilian University of Munich, Germany 
+15. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
+16. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
+17. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
+18. MPI for Biogeochemistry, Jena, Germany  
+19. Met Office Hadley Centre, UK
+20. Meteo France, France
+21. MetNorway, Norway 
+22. New Mexico Tech, USA
+23. Nansen Environmental and Remote Sensing Center, Norway
+24. National Center for Atmospheric Research (NCAR), USA
+25. Netherlands e-Science Center (NLeSC)
+26. Tyndall Centre, UK
+27. University of Arizona, USA
+28. University of East Anglia (UEA), UK
+29. University of Exeter, Exeter, UK
+30. University of Hamburg, Germany
+31. University of Leeds, UK
+32. University of Reading, UK
+33. Wageningen University, The Netherlands
+
+## Projects funding the ESMValTool Development
+1. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
+2. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
+3. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
+4. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
+5. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
 
 ## Contact and Support
 **ESMValTool Core Development Team**
@@ -24,3 +79,19 @@ The Earth System Model Evaluation Tool ([ESMValTool](http://www.esmvaltool.org/)
 * [Björn Brötz (DLR, Germany)](mailto:björn.broetz@dlr.de) ESMValTool Core Developer: contact for technical questions
 
 Contacts for specific diagnostic sets are the respective authors, as listed in the corresponding diagnostic documentation (including the ESMValTool development team wiki) and in the source code.
+
+## References
+
+Collins, M., R. Knutti, J. Arblaster, J.-L. Dufresne, T. Fichefet, P. Friedlingstein, X. Gao, W.J. Gutowski, T. Johns, G. Krinner, M. Shongwe, C. Tebaldi, A.J. Weaver and Wehner, M., 2013. Long-term Climate Change: Projections, Commitments and Irreversibility. In: T.F. Stocker, D. Qin, G.-K. Plattner, M. Tignor, S.K. Allen, J. Boschung, A. Nauels, Y. Xia, V. Bex and P.M. Midgley (Editor), Climate Change 2013: The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Cambridge, United Kingdom and New York, NY, USA, pp. 1029–1136.
+
+Eyring, V., Righi, M., Lauer, A., Evaldsson, M., Wenzel, S., Jones, C., Anav, A., Andrews, O., Cionni, I., Davin, E.L., Deser, C., Ehbrecht, C., Friedlingstein, P., Gleckler, P., Gottschaldt, K.D., Hagemann, S., Juckes, M., Kindermann, S., Krasting, J., Kunert, D., Levine, R., Loew, A., Mäkelä, J., Martin, G., Mason, E., Phillips, A.S., Read, S., Rio, C., Roehrig, R., Senftleben, D., Sterl, A., van Ulft, L.H., Walton, J., Wang, S. and Williams, K.D., 2016a. ESMValTool (v1.0) – a community diagnostic and performance metrics tool for routine evaluation of Earth system models in CMIP. Geosci. Model Dev., 9(5): 1747-1802.
+
+Eyring, V., Bony, S., Meehl, G.A., Senior, C.A., Stevens, B., Stouffer, R.J. and Taylor, K.E., 2016b. Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization. Geosci. Model Dev., 9(5): 1937-1958.
+
+Eyring, V., Gleckler, P.J., Heinze, C., Stouffer, R.J., Taylor, K.E., Balaji, V., Guilyardi, E., Joussaume, S., Kindermann, S., Lawrence, B.N., Meehl, G.A., Righi, M. and Williams, D.N., 2016c. Towards improved and more routine Earth system model evaluation in CMIP. Earth Syst. Dynam., 7(4): 813-830.
+
+Flato, G., Marotzke, J., Abiodun, B., Braconnot, P., Chou, S.C., Collins, W., Cox, P., Driouech, F., Emori, S., Eyring, V., Forest, C., Gleckler, P., Guilyardi, E., Jakob, C., Kattsov, V., Reason, C. and Rummukainen, M., 2013. Evaluation of Climate Models. In: T.F. Stocker, D. Qin, G.-K. Plattner, M. Tignor, S.K. Allen, J. Boschung, A. Nauels, Y. Xia, V. Bex and P.M. Midgley (Editor), Climate Change 2013: The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Cambridge, United Kingdom and New York, NY, USA, pp. 741–866.
+
+Phillips, A.S., Deser, C. and Fasullo, J., 2014. Evaluating Modes of Variability in Climate Models. Eos Trans. AGU, 95(49): 453-455.
+
+
