@@ -45,16 +45,16 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 13. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
 14. Ludwig Maximilian University of Munich, Germany 
 15. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
-16. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
-17. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
-18. MPI for Biogeochemistry, Jena, Germany  
-19. Met Office Hadley Centre, UK
-20. Meteo France, France
-21. MetNorway, Norway 
-22. New Mexico Tech, USA
-23. Nansen Environmental and Remote Sensing Center, Norway
-24. National Center for Atmospheric Research (NCAR), USA
-25. Netherlands e-Science Center (NLeSC)
+16. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
+17. MPI for Biogeochemistry, Jena, Germany  
+18. Met Office Hadley Centre, UK
+19. Meteo France, France
+20. MetNorway, Norway 
+21. New Mexico Tech, USA
+22. Nansen Environmental and Remote Sensing Center, Norway
+23. National Center for Atmospheric Research (NCAR), USA
+24. Netherlands e-Science Center (NLeSC)
+25. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
 26. Tyndall Centre, UK
 27. University of Arizona, USA
 28. University of East Anglia (UEA), UK
