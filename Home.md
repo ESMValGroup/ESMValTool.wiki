@@ -65,11 +65,14 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 33. Wageningen University, The Netherlands
 
 ## Projects funding the ESMValTool Development
-1. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
-2. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
-3. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
-4. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
-5. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
+1. DLR Project Earth System Model Evaluation (ESMVal) until 2015
+2. DLR "Klimarelevanz von atmosphärischen Spurengasen, Aerosolen und Wolken: Auf dem Weg zu EarthCARE und MERLIN (KliSAW)" project
+3. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
+4. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
+5. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
+6. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
+7. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
+8. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
 
 ## Contact and Support
 **ESMValTool Core Development Team**
