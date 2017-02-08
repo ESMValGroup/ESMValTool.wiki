@@ -32,8 +32,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 ## ESMValTool Development Team
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
 2. Alfred-Wegener-Institute Bremerhaven, Germany
-3. British Atmospheric Data Centre (BADC), UK
-4. Barcelona Computing Center (BSC), Spain
+3. Barcelona Computing Center (BSC), Spain
+4. British Atmospheric Data Centre (BADC), UK
 5. Colorado State University, USA
 6. Deutsches Klimarechenzentrum (DKRZ), Germany
 7. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
@@ -42,19 +42,19 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 10. GERICS Climate Service Center, Hamburg, Germany
 11. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
 12. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
-13. IPSL, France
-14. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
+13. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
+14. IPSL, France
 15. Ludwig Maximilian University of Munich, Germany 
-16. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
-17. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
-18. MPI for Biogeochemistry, Jena, Germany  
-19. Met Office Hadley Centre, UK
-20. Meteo France, France
-21. MetNorway, Norway 
-22. New Mexico Tech, USA
-23. Nansen Environmental and Remote Sensing Center, Norway
-24. National Center for Atmospheric Research (NCAR), USA
-25. Netherlands e-Science Center (NLeSC)
+16. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
+17. MPI for Biogeochemistry, Jena, Germany  
+18. Met Office Hadley Centre, UK
+19. Meteo France, France
+20. MetNorway, Norway 
+21. New Mexico Tech, USA
+22. Nansen Environmental and Remote Sensing Center, Norway
+23. National Center for Atmospheric Research (NCAR), USA
+24. Netherlands e-Science Center (NLeSC)
+25. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
 26. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
 27. Tyndall Centre, UK
 28. University of Arizona, USA
@@ -68,12 +68,13 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 ## Projects funding the ESMValTool Development
 1. DLR Project Earth System Model Evaluation (ESMVal) until 2015
 2. DLR "Klimarelevanz von atmosphärischen Spurengasen, Aerosolen und Wolken: Auf dem Weg zu EarthCARE und MERLIN (KliSAW)" project
-3. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
-4. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
-5. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
-6. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
-7. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
-8. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
+3. EU Horizon 2020 Advanced Prediction in Polar regions and beyond: Modelling, observing system design and LInkages associated with a Changing Arctic climate (APPLICATE) project
+4. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
+5. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
+6. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
+7. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
+8. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
+9. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
 
 ## Contact and Support
 **ESMValTool Core Development Team**
