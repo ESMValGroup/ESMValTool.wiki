@@ -31,7 +31,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 
 ## ESMValTool Development Team
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
-2. Alfred-Wegener-Institute Bremerhaven, Germany
+2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany
 3. Barcelona Computing Center (BSC), Spain
 4. British Atmospheric Data Centre (BADC), UK
 5. Colorado State University, USA
