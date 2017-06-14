@@ -30,21 +30,24 @@ Since the ESMValTool is freely available, modelling groups participating in CMIP
 We emphasize that this newly established routine evaluation of the ESMs cannot and is not meant to replace the cutting-edge and in-depth explorative analysis and research that makes use of CMIP output which will remain essential to close gaps in our scientific understanding. Rather we suggest to make the well-established parts of ESM evaluation that have demonstrated their value in the peer-reviewed literature more routine.
 
 ## ESMValTool Development Team
+**ESMValTool Core Development Team**
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
-2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany
-3. Barcelona Computing Center (BSC), Spain
-4. British Atmospheric Data Centre (BADC), UK
-5. Colorado State University, USA
-6. Deutsches Klimarechenzentrum (DKRZ), Germany
-7. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
-8. ETH Zurich, Switzerland
-9. Finnish Meteorological Institute (FMI), Finland
-10. GERICS Climate Service Center, Hamburg, Germany
-11. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
-12. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
-13. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
-14. IPSL, France
-15. Ludwig Maximilian University of Munich, Germany 
+2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing APPLICATE ESMValTool work)
+3. Barcelona Computing Center (BSC), Spain (overseeing PRIMAVERA ESMValTool work)
+4. Ludwig Maximilian University of Munich, Germany (overseeing CRESCENDO ESMValTool work)
+
+**ESMValTool Development Team**
+5. British Atmospheric Data Centre (BADC), UK
+6. Colorado State University, USA
+7. Deutsches Klimarechenzentrum (DKRZ), Germany
+8. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
+9. ETH Zurich, Switzerland
+10. Finnish Meteorological Institute (FMI), Finland
+11. GERICS Climate Service Center, Hamburg, Germany
+12. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
+13. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
+14. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
+15. IPSL, France
 16. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
 17. MPI for Biogeochemistry, Jena, Germany  
 18. Met Office Hadley Centre, UK
@@ -77,7 +80,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 9. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
 
 ## Contact and Support
-**ESMValTool Core Development Team**
+**ESMValTool Core Development Team at DLR**
 * [Veronika Eyring (DLR, Germany)](mailto:veronika.eyring@dlr.de) ESMValTool Core PI and Developer: contact for requests to use the ESMValTool and for collaboration with the development team, access to the PRIVATE GitHub repository 
 * [Axel Lauer (DLR, Germany)](mailto:axel.lauer@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions, access to the PRIVATE GitHub repository
 * [Mattia Righi (DLR, Germany)](mailto:mattia.righi@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions
