@@ -34,9 +34,9 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 **ESMValTool Core Development Team**
 
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
-2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing APPLICATE ESMValTool work)
-3. Barcelona Computing Center (BSC), Spain (overseeing PRIMAVERA ESMValTool work)
-4. Ludwig Maximilian University of Munich, Germany (overseeing CRESCENDO ESMValTool work)
+2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE ESMValTool work)
+3. Barcelona Computing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
+4. Ludwig Maximilian University of Munich, Germany (overseeing EU Horizon 2020 CRESCENDO ESMValTool work)
 
 **ESMValTool Development Team**
 
