@@ -90,6 +90,12 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 * [Mattia Righi (DLR, Germany)](mailto:mattia.righi@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions
 * [Björn Brötz (DLR, Germany)](mailto:björn.broetz@dlr.de) ESMValTool Core Developer: contact for technical questions
 
+**Project Specific Support**
+*  [Nikolay Koldunov (AWI, Germany)(mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
+*  Javier Vegas@bsc.es(mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
+*  Alexander Loew (mailto:alexander.loew@lmu.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
+
+**ESMValTool Diagnostics**
 Contacts for specific diagnostic sets are the respective authors, as listed in the corresponding diagnostic documentation (including the ESMValTool development team wiki) and in the source code.
 
 ## References
