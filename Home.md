@@ -34,7 +34,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 **ESMValTool Core Development Team**
 
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
-2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE ESMValTool work)
+2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE and TRR181 ESMValTool work)
 3. Barcelona Computing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
 4. Ludwig Maximilian University of Munich, Germany (overseeing EU Horizon 2020 CRESCENDO ESMValTool work)
 
@@ -81,6 +81,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 7. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
 8. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
 9. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
+10. DFG TRR181 – Energy transfers in Atmosphere and Ocean
 
 ## Contact and Support
 **ESMValTool Core Development Team at DLR**
