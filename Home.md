@@ -35,7 +35,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 
 1. Deutsches Zentrum für Luft- und Raumfahrt (DLR), Institut für Physik der Atmosphäre, Germany (PI)
 2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE and TRR181 ESMValTool work)
-3. Barcelona Supercomputing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
+3. Barcelona Computing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
 4. Ludwig Maximilian University of Munich, Germany (overseeing EU Horizon 2020 CRESCENDO ESMValTool work)
 
 **ESMValTool Development Team**
@@ -72,15 +72,16 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 34. Wageningen University, The Netherlands
 
 ## Projects funding the ESMValTool Development
-1. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany1. DLR Project Earth System Model Evaluation (ESMVal) until 2015
+1. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
 2. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
 3. DFG TRR181 – Energy transfers in Atmosphere and Ocean
-4. DLR "Klimarelevanz von atmosphärischen Spurengasen, Aerosolen und Wolken: Auf dem Weg zu EarthCARE und MERLIN (KliSAW)" project
-5. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
-6. EU Horizon 2020 Advanced Prediction in Polar regions and beyond: Modelling, observing system design and LInkages associated with a Changing Arctic climate (APPLICATE) project
-7. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
-8. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
-9. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
+4. DLR Project Earth System Model Evaluation (ESMVal) until 2015
+5. DLR "Klimarelevanz von atmosphärischen Spurengasen, Aerosolen und Wolken: Auf dem Weg zu EarthCARE und MERLIN (KliSAW)" project
+6. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
+7. EU Horizon 2020 Advanced Prediction in Polar regions and beyond: Modelling, observing system design and LInkages associated with a Changing Arctic climate (APPLICATE) project
+8. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
+9. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
+10. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
 
 
 ## Contact and Support
@@ -92,7 +93,7 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 
 **Project Specific Support**
 *  [Nikolay Koldunov (AWI, Germany)(mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
-*  Javier Vegas (mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
+*  Javier Vegas@bsc.es(mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
 *  Alexander Loew (mailto:alexander.loew@lmu.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
 
 **ESMValTool Diagnostics**
@@ -111,5 +112,3 @@ Eyring, V., Gleckler, P.J., Heinze, C., Stouffer, R.J., Taylor, K.E., Balaji, V.
 Flato, G., Marotzke, J., Abiodun, B., Braconnot, P., Chou, S.C., Collins, W., Cox, P., Driouech, F., Emori, S., Eyring, V., Forest, C., Gleckler, P., Guilyardi, E., Jakob, C., Kattsov, V., Reason, C. and Rummukainen, M., 2013. Evaluation of Climate Models. In: T.F. Stocker, D. Qin, G.-K. Plattner, M. Tignor, S.K. Allen, J. Boschung, A. Nauels, Y. Xia, V. Bex and P.M. Midgley (Editor), Climate Change 2013: The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge University Press, Cambridge, United Kingdom and New York, NY, USA, pp. 741–866.
 
 Phillips, A.S., Deser, C. and Fasullo, J., 2014. Evaluating Modes of Variability in Climate Models. Eos Trans. AGU, 95(49): 453-455.
-
-
