@@ -94,8 +94,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 **Project Specific Support**
 *  [Nikolay Koldunov (AWI, Germany)](mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
 *  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
-*  [Alexander Loew (LMU, Germany)](mailto:alexander.loew@lmu.de)] for the EU Horizon 2020 CRESCENDO ESMValTool work.
-*  [Ben Mueller (LMU, Germany)] (mailto:B.Mueller@iggf.geo.uni-muenchen.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
+*  [Alexander Loew (LMU, Germany)](mailto:alexander.loew@lmu.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
+*  [Ben Mueller (LMU, Germany)](mailto:B.Mueller@iggf.geo.uni-muenchen.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
 
 **ESMValTool Diagnostics**
 Contacts for specific diagnostic sets are the respective authors, as listed in the corresponding diagnostic documentation (including the ESMValTool development team wiki) and in the source code.
