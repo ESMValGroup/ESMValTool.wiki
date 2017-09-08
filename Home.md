@@ -37,39 +37,40 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE and TRR181 ESMValTool work)
 3. Barcelona Computing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
 4. Ludwig Maximilian University of Munich, Germany (overseeing EU Horizon 2020 CRESCENDO ESMValTool work)
+5. University of Reading, United Kingdom
 
 **ESMValTool Development Team**
 
-5. British Atmospheric Data Centre (BADC), UK
-6. Colorado State University, USA
-7. Deutsches Klimarechenzentrum (DKRZ), Germany
-8. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
-9. ETH Zurich, Switzerland
-10. Finnish Meteorological Institute (FMI), Finland
-11. GERICS Climate Service Center, Hamburg, Germany
-12. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
-13. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
-14. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
-15. IPSL, France
-16. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
-17. MPI for Biogeochemistry, Jena, Germany  
-18. Met Office Hadley Centre, UK
-19. Meteo France, France
-20. MetNorway, Norway 
-21. New Mexico Tech, USA
-22. Nansen Environmental and Remote Sensing Center, Norway
-23. National Center for Atmospheric Research (NCAR), USA
-24. Netherlands e-Science Center (NLeSC)
-25. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
-26. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
-27. Tyndall Centre, UK
-28. University of Arizona, USA
-29. University of East Anglia (UEA), UK
-30. University of Exeter, Exeter, UK
-31. University of Hamburg, Germany
-32. University of Leeds, UK
-33. University of Reading, UK
-34. Wageningen University, The Netherlands
+6. British Atmospheric Data Centre (BADC), UK
+7. Colorado State University, USA
+8. Deutsches Klimarechenzentrum (DKRZ), Germany
+9. Agenzia nazionale per le nuove tecnologie, l’energia e lo sviluppo economico sostenibile (ENEA), Italy
+10. ETH Zurich, Switzerland
+11. Finnish Meteorological Institute (FMI), Finland
+12. GERICS Climate Service Center, Hamburg, Germany
+13. Geophysical Fluid Dynamics Laboratory (GFLD) NOAA, USA
+14. Instituto Nacional de Pesquisas Espaciais (INPE), Brazil 
+15. Institute of Atmospheric Sciences and Climate – Consiglio Nazionale delle Ricerche (ISAC-CNR), Italy
+16. IPSL, France
+17. Max-Planck-Institute (MPI) for Meteorology, Hamburg, Germany  
+18. MPI for Biogeochemistry, Jena, Germany  
+19. Met Office Hadley Centre, UK
+20. Meteo France, France
+21. MetNorway, Norway 
+22. New Mexico Tech, USA
+23. Nansen Environmental and Remote Sensing Center, Norway
+24. National Center for Atmospheric Research (NCAR), USA
+25. Netherlands e-Science Center (NLeSC)
+26. Royal Netherlands Meteorological Institute (KNMI), The Netherlands
+27. Swedish Meteorological and Hydrological Institute (SMHI), Norrköping, Sweden
+28. Tyndall Centre, UK
+29. University of Arizona, USA
+30. University of East Anglia (UEA), UK
+31. University of Exeter, Exeter, UK
+32. University of Hamburg, Germany
+33. University of Leeds, UK
+34. University of Reading, UK
+35. Wageningen University, The Netherlands
 
 ## Projects funding the ESMValTool Development
 1. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
