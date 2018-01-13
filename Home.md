@@ -43,8 +43,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 2. Alfred-Wegener-Institute Bremerhaven (AWI), Germany (overseeing EU Horizon 2020 APPLICATE and TRR181 ESMValTool work)
 3. Barcelona Computing Center (BSC), Spain (overseeing EU Horizon 2020 PRIMAVERA ESMValTool work)
 4. Ludwig Maximilian University of Munich, Germany (overseeing EU Horizon 2020 CRESCENDO ESMValTool work)
-5. Netherlands e-Science Center (NLeSC)
-6. University of Reading, United Kingdom
+5. Netherlands e-Science Center (NLeSC) (overseeing C3S-MAGIC technical ESMValTool work)
+6. University of Reading, United Kingdom (overseeing C3S-MAGIC technical ESMValTool work)
 
 **ESMValTool Development Team**
 
