@@ -79,17 +79,17 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 35. Wageningen University, The Netherlands
 
 ## Projects funding the ESMValTool Development
-1. BMBF CMIP6-DICAD project that funds CMIP6 activities in Germany
-2. Copernicus Climate Change Service (C3S) Lot 1 and Lot 2 Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC) projects 
-3. DFG TRR181 – Energy transfers in Atmosphere and Ocean
-4. DLR Project Earth System Model Evaluation (ESMVal) until 2015
+1. Federal Ministry of Education and Research (BMBF) CMIP6-DICAD project
+2. Copernicus Climate Change Service (C3S) "Metrics and Access to Global Indices for Climate Projections (C3S-MAGIC)" projects 
+3. Deutsche Forschungsgemeinschaft "TRR181 – Energy transfers in Atmosphere and Ocean" project
+4. DLR "Earth System Model Evaluation (ESMVal)" project until 2015
 5. DLR "Klimarelevanz von atmosphärischen Spurengasen, Aerosolen und Wolken: Auf dem Weg zu EarthCARE und MERLIN (KliSAW)" project
-6. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG) project
-7. EU Horizon 2020 Advanced Prediction in Polar regions and beyond: Modelling, observing system design and LInkages associated with a Changing Arctic climate (APPLICATE) project
-8. EU Horizon 2020 Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO) project
-9. EU FP7 Project Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE) until 2016
-10. EU Horizon 2020 PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA) project
-
+6. ESA Climate Change Initiative Climate Model User Group (ESA CCI CMUG)
+7. EU Horizon 2020 project "Advanced Prediction in Polar regions and beyond: Modelling, observing system design and LInkages associated with a Changing Arctic climate (APPLICATE)"
+8. EU Horizon 2020 project "Coordinated Research in Earth Systems and Climate: Experiments, kNowledge, Dissemination and Outreach (CRESCENDO)"
+9. EU FP7 project "Earth system Model Bias Reduction and assessing Abrupt Climate change (EMBRACE)" until 2016
+10. EU Horizon 2020 "PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA)"
+11. Helmholtz Society project "Advanced Earth System Model Evaluation for CMIP (EVal4CMIP)"
 
 ## Contact and Support
 **ESMValTool Core Development Team at DLR (ESMValTool PI)**
@@ -101,7 +101,6 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 **Project Specific Support**
 *  [Nikolay Koldunov (AWI, Germany)](mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
 *  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
-*  Alexander Loew (LMU, Germany) for the EU Horizon 2020 CRESCENDO ESMValTool work.
 *  [Ben Mueller (LMU, Germany)](mailto:B.Mueller@iggf.geo.uni-muenchen.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
 
 **ESMValTool Diagnostics**
