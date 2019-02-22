@@ -101,8 +101,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 
 **Project Specific Support**
 *  [Nikolay Koldunov (AWI, Germany)](mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
-*  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA ESMValTool work.
-*  [Ben Mueller (LMU, Germany)](mailto:B.Mueller@iggf.geo.uni-muenchen.de) for the EU Horizon 2020 CRESCENDO ESMValTool work.
+*  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA and HighResMIP ESMValTool work.
+*  [Valeriu Predoi](mailto:valeriu.predoi@ncas.ac.uk) for the UK, MetOffice AutoAssess, and EU Horizon 2020 CRESCENDO ESMValTool work.
 *  [Lee de Mora (Plymouth Marine Laboratory, UK)](mailto:ledm@pml.ac.uk) for ocean diagnotsics and regridding
 
 **ESMValTool Diagnostics**
