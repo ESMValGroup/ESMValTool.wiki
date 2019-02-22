@@ -93,17 +93,23 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 11. Helmholtz Society project "Advanced Earth System Model Evaluation for CMIP (EVal4CMIP)"
 
 ## Contact and Support
-**ESMValTool Core Development Team at DLR (ESMValTool PI)**
+** ESMValTool PI**
 * [Veronika Eyring (DLR, Germany)](mailto:veronika.eyring@dlr.de) ESMValTool Core PI and Developer: contact for requests to use the ESMValTool and for collaboration with the development team, access to the PRIVATE GitHub repository 
 * [Axel Lauer (DLR, Germany)](mailto:axel.lauer@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions, access to the PRIVATE GitHub repository
 * [Mattia Righi (DLR, Germany)](mailto:mattia.righi@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions
 * [Björn Brötz (DLR, Germany)](mailto:björn.broetz@dlr.de) ESMValTool Core Developer: contact for technical questions
 
+**ESMValTool Core Development Team**
+* ESMValTool PI Team at DLR (see above)
+*  [Bouwe Andela (NLesc, The Netherlands)](mailto:b.andela@esciencecenter.nl) Core developer, responsible for C3S-MAGIC ESMValTool work.
+*  [Lee de Mora (Plymouth Marine Laboratory, UK)](mailto:ledm@pml.ac.uk) Core developer, responsible for ocean diagnotsics and regridding.
+*  [Valeriu Predoi](mailto:valeriu.predoi@ncas.ac.uk) Core developer, responsible for the UK, MetOffice AutoAssess, and EU Horizon 2020 CRESCENDO ESMValTool work.
+*  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es), Core developer, responsible for the EU Horizon 2020 PRIMAVERA and HighResMIP ESMValTool work.
+
 **Project Specific Support**
-*  [Nikolay Koldunov (AWI, Germany)](mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work
-*  [Javier Vegas (BSC, Spain)](mailto:javier.vegas@bsc.es) for the EU Horizon 2020 PRIMAVERA and HighResMIP ESMValTool work.
-*  [Valeriu Predoi](mailto:valeriu.predoi@ncas.ac.uk) for the UK, MetOffice AutoAssess, and EU Horizon 2020 CRESCENDO ESMValTool work.
-*  [Lee de Mora (Plymouth Marine Laboratory, UK)](mailto:ledm@pml.ac.uk) for ocean diagnotsics and regridding
+*  [Nikolay Koldunov (AWI, Germany)](mailto:nikolay.koldunov@awi.de) for the EU Horizon 2020 APPLICATE and TRR181 ESMValTool work.
+*  [Ben Mueller (LMU, Germany)](mailto:B.Mueller@iggf.geo.uni-muenchen.de) for C3S-511 ESMValTool work.
+*  [Klaus Zimmermann (SMHI, Sweden)](mailto:klaus.zimmermann@smhi.de) for the implementation of CRESCDNO RT1 diagnostics in the ESMValTool.
 
 **ESMValTool Diagnostics**
 Contacts for specific diagnostic sets are the respective authors, as listed in the corresponding diagnostic documentation (including the ESMValTool development team wiki) and in the source code.
