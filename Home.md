@@ -94,8 +94,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 
 ## Contact and Support
 **ESMValTool PI**
-* [Veronika Eyring (DLR, Germany)](mailto:veronika.eyring@dlr.de) ESMValTool Core PI and Developer: contact for requests to use the ESMValTool and for collaboration with the development team, access to the PRIVATE GitHub repository 
-* [Axel Lauer (DLR, Germany)](mailto:axel.lauer@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions, access to the PRIVATE GitHub repository
+* [Veronika Eyring (DLR, Germany)](mailto:veronika.eyring@dlr.de) ESMValTool PI: contact for requests to use the ESMValTool and for collaboration with the development team, access to the PRIVATE GitHub repositories 
+* [Axel Lauer (DLR, Germany)](mailto:axel.lauer@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions, access to the PRIVATE GitHub repositories
 * [Mattia Righi (DLR, Germany)](mailto:mattia.righi@dlr.de) ESMValTool Core Developer: contact for technical and scientific questions
 * [Björn Brötz (DLR, Germany)](mailto:björn.broetz@dlr.de) ESMValTool Core Developer: contact for technical questions
 
