@@ -92,6 +92,8 @@ We emphasize that this newly established routine evaluation of the ESMs cannot a
 10. EU Horizon 2020 "PRocess-based climate sIMulation: AdVances in high-resolution modelling and European climate Risk Assessment (PRIMAVERA)"
 11. Helmholtz Society project "Advanced Earth System Model Evaluation for CMIP (EVal4CMIP)"
 12. National Environmental Research Council (NERC) National Capability Science Multi-Centre (NCSMC) funding for the U.K. Earth System Modelling project (Grant NE/N018036/1).
+13. NWO project "eWaterCycle II"
+14. EU Horizon 2020 project "European Climate Prediction system (EUCP)"
 
 ## Contact and Support
 **ESMValTool PI**
