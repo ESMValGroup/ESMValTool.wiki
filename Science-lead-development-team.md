@@ -1,1 +1,2 @@
-[[Meeting notes]]
+Meeting notes from the science lead development team meetings have moved to [Community](https://github.com/ESMValGroup/Community)
+and can now be found [here](https://github.com/ESMValGroup/Community/blob/main/Science%20Lead/README.md).
